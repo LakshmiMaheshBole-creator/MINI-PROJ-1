@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Expense Tracker</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#eef2f7;
+margin:0;
+padding:0;
+}
+
+/* Container */
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+/* Header */
+
+.header{
+text-align:center;
+background:#2c7be5;
+color:white;
+padding:35px;
+margin-bottom:25px;
+border-radius:8px;
+}
+
+.header h1{
+margin:0;
+}
+
+.header p{
+margin-top:8px;
+font-size:15px;
+}
+
+/* Summary Cards */
+
+.summary{
+display:flex;
+justify-content:space-evenly;
+margin:20px 0;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+border:1px solid #ddd;
+width:220px;
+text-align:center;
+box-shadow:0 3px 6px rgba(0,0,0,0.08);
+}
+
+.amount{
+font-size:20px;
+font-weight:bold;
+margin-top:10px;
+}
+
+/* Categories */
+
+.categories{
+background:white;
+margin:25px 0;
+padding:20px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.category{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #eee;
+}
+
+.category:last-child{
+border-bottom:none;
+}
+
+/* Transactions */
+
+.transactions{
+margin:25px 0;
+}
+
+.transaction{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px;
+margin-bottom:12px;
+border-radius:10px;
+border:1px solid #ddd;
+box-shadow:0 2px 5px rgba(0,0,0,0.08);
+}
+
+.transaction h4{
+margin:0;
+}
+
+.transaction p{
+margin:3px 0 0 0;
+font-size:13px;
+color:gray;
+}
+
+.price{
+font-weight:bold;
+color:#2c7be5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+<h1>My Expense Tracker</h1>
+<p>Track your monthly spending</p>
+</header>
+
+<section class="summary">
+
+<div class="card">
+<h3>Total Spent</h3>
+<p class="amount">₹12,500</p>
+</div>
+
+<div class="card">
+<h3>Highest Category</h3>
+<p class="amount">Shopping</p>
+</div>
+
+<div class="card">
+<h3>Current Month</h3>
+<p class="amount">February 2026</p>
+</div>
+
+</section>
+
+<section class="categories">
+
+<h2>Expense Categories</h2>
+
+<div class="category">
+<span>Food</span>
+<span>₹3500</span>
+</div>
+
+<div class="category">
+<span>Transport</span>
+<span>₹2000</span>
+</div>
+
+<div class="category">
+<span>Shopping</span>
+<span>₹4500</span>
+</div>
+
+<div class="category">
+<span>Entertainment</span>
+<span>₹2500</span>
+</div>
+
+</section>
+
+<section class="transactions">
+
+<h2>Recent Transactions</h2>
+
+<div class="transaction">
+<div>
+<h4>Grocery Store</h4>
+<p>20 Feb 2026</p>
+</div>
+<span class="price">₹1200</span>
+</div>
+
+<div class="transaction">
+<div>
+<h4>Movie Tickets</h4>
+<p>18 Feb 2026</p>
+</div>
+<span class="price">₹600</span>
+</div>
+
+<div class="transaction">
+<div>
+<h4>Cab Ride</h4>
+<p>16 Feb 2026</p>
+</div>
+<span class="price">₹350</span>
+</div>
+
+</section>
+
+</div>
+
+</body>
+</html>

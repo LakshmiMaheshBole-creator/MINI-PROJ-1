@@ -1,0 +1,109 @@
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f9;
+margin:0;
+padding:0;
+}
+
+.header{
+text-align:center;
+background:#2c7be5;
+color:white;
+padding:35px;
+margin-bottom:25px;
+}
+
+.header h1{
+margin:0;
+}
+
+.header p{
+margin-top:8px;
+font-size:15px;
+}
+
+/* Summary Cards */
+
+.summary{
+display:flex;
+justify-content:space-evenly;
+margin:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+border:1px solid #ddd;
+width:220px;
+text-align:center;
+box-shadow:0 3px 6px rgba(0,0,0,0.08);
+}
+
+.amount{
+font-size:20px;
+font-weight:bold;
+margin-top:10px;
+}
+
+/* Categories */
+
+.categories{
+background:white;
+margin:25px;
+padding:20px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.categories h2{
+margin-bottom:15px;
+}
+
+.category{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #eee;
+}
+
+.category:last-child{
+border-bottom:none;
+}
+
+/* Transactions */
+
+.transactions{
+margin:25px;
+}
+
+.transactions h2{
+margin-bottom:15px;
+}
+
+.transaction{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px;
+margin-bottom:12px;
+border-radius:10px;
+border:1px solid #ddd;
+box-shadow:0 2px 5px rgba(0,0,0,0.08);
+}
+
+.transaction h4{
+margin:0;
+}
+
+.transaction p{
+margin:3px 0 0 0;
+font-size:13px;
+color:gray;
+}
+
+.price{
+font-weight:bold;
+color:#2c7be5;
+}
